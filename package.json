@@ -1,0 +1,15 @@
+{
+  "name": "fileprocessorapp_v2",
+  "version": "1.0.0",
+  "description": "Text file processing desktop app.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^39.2.7"
+  },
+  "dependencies": {
+    "nspell": "^2.1.5"
+  }
+}
